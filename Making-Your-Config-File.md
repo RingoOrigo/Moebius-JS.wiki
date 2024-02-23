@@ -26,7 +26,9 @@ Below is a template config.json file. You want to replace each value with one co
 	"botName" : "Moebius",
 	"botRepo" : "https://github.com/RingoOrigo/Moebius-JS",
 	"botCreator" : "Ringo Origo",
-	"helpServer" : "https://discord.gg/e3ffGxdxzM"
+	"helpServer" : "https://discord.gg/e3ffGxdxzM",
+        "mongoDBURI" : "Your MongoDB access URL",
+	"currencyName" : "Ouro"
 }
 ```
 _Values that are not considered "sensitive" have been left in the template above, unaltered._
