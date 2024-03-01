@@ -28,7 +28,15 @@ Below is a template config.json file. You want to replace each value with one co
 	"botCreator" : "Ringo Origo",
 	"helpServer" : "https://discord.gg/e3ffGxdxzM",
         "mongoDBURI" : "Your MongoDB access URL",
-	"currencyName" : "Ouro"
+	"currencyName" : "Ouro",
+	"messageResponses": [
+		"Your luck well and truly came to an end on the day you chose to disturb me.",
+		"Rest assured, your disturbance has not gone unnoticed.",
+		"<:Padraig:1212937819580932116> Think you can disturb me? <:DONTFORGETME:1212937847716454413>",
+		"I will demonstrate beyond all doubt that there is no future for you in this world.",
+		"I will end this dream of yours you call reality.",
+		"Do not provoke me, Ouroboros."
+	]
 }
 ```
 _Values that are not considered "sensitive" have been left in the template above, unaltered._
